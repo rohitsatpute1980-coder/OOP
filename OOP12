@@ -1,0 +1,44 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+template<typename T1, typename T2, typename T3>
+class student
+{
+public:
+    T1 marks;
+    T2 name;
+    T3 rollno;
+
+    void display()
+    {
+        cout << "marks" << marks << endl;
+        cout << "name" << name << endl;
+        cout << "rollno" << rollno << endl;
+    }
+};
+
+int main()
+{
+    student<float, string, int> s1;
+    student<float, string, int> s2;
+    student<float, string, int> s3;
+
+    s1.marks = 99.99;
+    s1.name = "DIEGO JOTA";
+    s1.rollno = 14;
+
+    s2.marks = 100;
+    s2.name = "RONALDO";
+    s2.rollno = 7;
+
+    s3.marks = 100;
+    s3.name = "MESSI";
+    s3.rollno = 10;
+
+    s1.display();
+    s2.display();
+    s3.display();
+
+    return 0;
+}
